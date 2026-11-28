@@ -28,7 +28,6 @@ TAKEAWAY                Check behind tray 2.
 - A digest short enough to read while the coffee is still hot.
 
 That's the recipe. Individual batches may vary wildly in nutritional value.
-
 </details>
 
 <p align="center"><a href="https://github.com/slopagainstslop?tab=repositories"><strong>Inspect the cans on the shelf →</strong></a></p>
